@@ -1,0 +1,95 @@
+.card {
+    padding: 40px 0;
+}
+
+.card-title {
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+.card-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.card-poster {
+    width: 350px;
+    border-radius: 18px;
+    margin-bottom: 20px;
+}
+
+.card-info {
+    flex: 1;
+    min-width: 280px;
+    
+}
+
+.card-detail-fact {
+    max-width: 900px;
+    font-size: 18px;
+    color: var(--main-color);
+    margin-bottom: 30px;
+}
+
+.card-genres {
+    font-size: 18px;
+    color: #6C6A6A;
+    margin-bottom: 30px;
+}
+
+.card-detail-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.card-detail-facts-item {
+    text-align: center;
+    min-width: 80px;
+}
+
+.card-detail-facts-title {
+    font-size: 18px;
+    color: #6C6A6A;
+    margin-bottom: 8px;
+}
+
+.card-detail-facts-text {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.movie__detail-stars {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 30px;
+}
+
+.movie__detail-stars img {
+    width: 40px;
+    height: 40px;
+}
+
+.movie__detail-actors-title {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.movie__detail-actors-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.movie__detail-actors-list li {
+    font-size: 16px;
+}
+
+.movie__detail-actors-list a {
+    /* color: #131313; */
+    color: var(--main-color);
+
+}

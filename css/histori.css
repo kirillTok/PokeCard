@@ -1,0 +1,19 @@
+.facts {
+    margin: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid var(--accent-color);
+    border-radius: 10px;
+    padding: 10px;
+}   
+
+.facts img {
+    width: 200px;
+    border-radius: 10px;
+}
+
+p {
+    font-size: 20px;
+    font-weight: bold;
+}
